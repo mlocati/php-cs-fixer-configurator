@@ -1,5 +1,5 @@
 {
-    "version": "3.95.31",
+    "version": "3.95.32",
     "indent": "    ",
     "lineEnding": "\n",
     "fixers": {
@@ -9535,7 +9535,7 @@
                     "before_array_assignments_colon": false
                 }
             },
-            "description": "Rules covering ``Doctrine`` annotations with configuration based on examples found in `Doctrine Annotation documentation <https:\/\/www.doctrine-project.org\/projects\/doctrine-annotations\/en\/latest\/annotations.html>`_ and `Symfony documentation <https:\/\/symfony.com\/doc\/master\/bundles\/SensioFrameworkExtraBundle\/annotations\/routing.html>`_."
+            "description": "Rules covering ``Doctrine`` annotations with configuration based on examples found in `Doctrine Annotation documentation <https:\/\/www.doctrine-project.org\/projects\/doctrine-annotations\/en\/stable\/annotations.html>`_ and `Symfony documentation <https:\/\/symfony.com\/doc\/master\/bundles\/SensioFrameworkExtraBundle\/annotations\/routing.html>`_."
         },
         "@PER": {
             "rules": [],
